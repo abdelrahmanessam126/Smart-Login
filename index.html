@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+
+    <div class=" login-page mt-5 p-5 text-center mx-auto">
+
+      <div class="container">
+        <h1 class="pb-3">Smart Login System</h1>
+
+        <div class="form-floating mb-3">
+          <input
+            type="email"
+            class="form-control"
+            id="EmailInput"
+            placeholder="name@example.com"
+            autocomplete="off"
+          />
+          <label for="EmailInput">Enter your email</label>
+        </div>
+        <div class="form-floating ">
+          <input
+            type="Password"
+            class="form-control"
+            id="PasswordInput"
+            placeholder="Password"
+            autocomplete="off"
+          />
+          <label for="PasswordInput">Enter your password</label>
+        </div>
+
+        <button class="w-100 mt-3" id="loginButton">Login</button>
+
+        <p class="pt-2 signupLink">Don’t have an account? <a href="./signUp.html">Sign Up</a></p>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

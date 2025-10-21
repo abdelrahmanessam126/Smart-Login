@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="login-page mt-5 p-5 text-center mx-auto">
+      <div class="container">
+        <h1 class="pb-3">Smart Login System</h1>
+
+        <div class="form-floating mb-3">
+          <input
+            oninput="regexOfInputs(regex.name,this)"
+            type="text"
+            autocomplete="new-password"
+            class="form-control"
+            id="nameInput"
+            placeholder="name@example.com"
+            
+          />
+          <label for="nameInput">Enter your name</label>
+        </div>
+
+        <div class="form-floating mb-3">
+          <input
+            oninput="regexOfInputs(regex.email,this)"
+            type="email"
+            autocomplete="off"
+            class="form-control"
+            id="emailInput"
+            placeholder="name@example.com"
+            
+          />
+          <label for="emailInput">Enter your email</label>
+        </div>
+        <div class="form-floating">
+          <input
+            type="password"
+            class="form-control"
+            id="passwordInput"
+            placeholder="Password"
+            autocomplete="new-password"
+          />
+          <label for="passwordInput">Enter your password</label>
+        </div>
+
+        <button class=" w-100 mt-3" id="signupButton">Sign Up</button>
+
+        <p class="pt-2 signinLink">
+          You have an account? <a href="./index.html">Sign in </a>
+        </p>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/signup.js"></script>
+  </body>
+</html>
